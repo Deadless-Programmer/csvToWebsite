@@ -1,0 +1,10 @@
+{
+  "name": "job-task",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node generate.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.4.0"
+  }
+}
